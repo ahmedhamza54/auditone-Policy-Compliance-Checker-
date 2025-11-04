@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "name": "Username is at most 8 characters",
+    "attribute": "username",
+    "condition": "length_less_than_equals",
+    "value": 8
+  },
+  {
+    "id": 2,
+    "name": "Access level is not admin",
+    "attribute": "access_level",
+    "condition": "not_equals",
+    "value": "admin"
+  },
+  {
+    "id": 3,
+    "name": "Department starts with D or H",
+    "attribute": "department",
+    "condition": "startswith",
+    "value": "D"  
+  },
+  {
+    "id": 4,
+    "name": "Department contains 'Dev'",
+    "attribute": "department",
+    "condition": "contains",
+    "value": "Dev"
+  },
+  {
+    "id": 5,
+    "name": "Age greater than or equal to 21",
+    "attribute": "age",
+    "condition": "greater_than_equals",
+    "value": 21
+  },
+  {
+    "id": 6,
+    "name": "Username should not be 'admin'",
+    "attribute": "username",
+    "condition": "not_equals",
+    "value": "admin"
+  },
+  {
+    "id": 7,
+    "name": "Department is not HR",
+    "attribute": "department",
+    "condition": "not_equals",
+    "value": "HR"
+  },
+  {
+    "id": 8,
+    "name": "Access level contains 'user'",
+    "attribute": "access_level",
+    "condition": "contains",
+    "value": "user"
+  },
+  {
+    "id": 9,
+    "name": "Age less than 60 (not near retirement)",
+    "attribute": "age",
+    "condition": "less_than",
+    "value": 60
+  }
+]

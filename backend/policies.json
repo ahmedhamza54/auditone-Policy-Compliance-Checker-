@@ -1,0 +1,56 @@
+[
+    {
+        "name": "Username starts with 'E'",
+        "attribute": "username",
+        "condition": "startswith",
+        "value": "E"
+    },
+    {
+        "name": "Username ends with 'x'",
+        "attribute": "username",
+        "condition": "endswith",
+        "value": "x"
+    },
+    {
+        "name": "Username contains 'jo'",
+        "attribute": "username",
+        "condition": "contains",
+        "value": "jo"
+    },
+    {
+        "name": "Username length <= 5",
+        "attribute": "username",
+        "condition": "length_less_than_equals",
+        "value": 5
+    },
+    {
+        "name": "Age greater than 25",
+        "attribute": "age",
+        "condition": "greater_than",
+        "value": 25
+    },
+    {
+        "name": "Department equals 'HR'",
+        "attribute": "department",
+        "condition": "equals",
+        "value": "HR"
+    },
+    {
+        "name": "Access level not equals 'admin'",
+        "attribute": "access_level",
+        "condition": "not_equals",
+        "value": "admin"
+    },
+    {
+        "name": "Department contains 'Dev'",
+        "attribute": "department",
+        "condition": "contains",
+        "value": "Dev"
+    },
+    {
+        "name": "Username length <= 5",
+        "attribute": "department",
+        "condition": "length_less_than_equals",
+        "value": 10
+    }
+]

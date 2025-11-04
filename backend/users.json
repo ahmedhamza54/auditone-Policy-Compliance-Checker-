@@ -1,0 +1,32 @@
+[
+    {
+        "username": "Emilx",
+        "age": 27,
+        "department": "HR",
+        "access_level": "user"
+    },
+    {
+        "username": "Ejox",
+        "age": 30,
+        "department": "DevOps",
+        "access_level": "admin"
+    },
+    {
+        "username": "Jonny",
+        "age": 22,
+        "department": "Development",
+        "access_level": "editor"
+    },
+    {
+        "username": "Ed",
+        "age": 33,
+        "department": "HR",
+        "access_level": "admin"
+    },
+    {
+        "username": "Alex",
+        "age": 29,
+        "department": "Dev",
+        "access_level": "user"
+    }
+]
